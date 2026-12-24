@@ -8,7 +8,7 @@ const dict = {
   items: [
     {
       q: { ar: 'هل أنا أشتري العطر الأصلي بعلامته؟', en: 'Am I buying the original branded perfume?', fr: "Est-ce que j'achète le parfum original de la marque ?" },
-      a: { ar: 'لا. أنت تشتري قنينة فيرا المميزة، ونملؤها بالعطر العالمي الذي تختاره. القنينة نفسها تصميمنا الخاص بشعار فيرا.', en: 'No. You purchase the signature VERA bottle, which we fill with the international fragrance you select. The bottle itself is our own design bearing the VERA logo.', fr: "Non. Vous achetez le flacon signature VERA, que nous remplissons avec le parfum international de votre choix. Le flacon lui-même est notre propre design arborant le logo VERA." },
+      a: { ar: 'لا. عطورنا مستوحاة من روائح مشهورة وليست العطور الأصلية، ولا ترتبط VERA بأصحاب الماركات.', en: 'No. Our fragrances are inspired by well-known scents, not the originals. VERA is not affiliated with those brands.', fr: 'Non. Nos parfums sont inspirés de senteurs connues, ce ne sont pas les originaux. VERA n\'est pas affiliée à ces marques.' },
     },
     {
       q: { ar: 'ما الأحجام المتوفرة؟', en: 'What sizes are available?', fr: 'Quelles tailles sont disponibles ?' },
@@ -24,7 +24,7 @@ const dict = {
     },
     {
       q: { ar: 'هل العطور أصلية؟', en: 'Are the fragrances authentic?', fr: 'Les parfums sont-ils authentiques ?' },
-      a: { ar: 'نعتمد فقط على مصادر موثوقة لتعبئة قنينات فيرا، ونتخذ الجودة على محمل الجد.', en: 'We source exclusively from trusted suppliers to fill VERA bottles, and we take quality seriously.', fr: 'Nous nous fournissons exclusivement auprès de fournisseurs de confiance pour remplir les flacons VERA, et la qualité est pour nous une priorité.' },
+      a: { ar: 'لا. عطورنا مستوحاة من روائح مشهورة وليست العطور الأصلية، ولا ترتبط VERA بأصحاب الماركات.', en: 'No. Our fragrances are inspired by well-known scents, not the originals. VERA is not affiliated with those brands.', fr: 'Non. Nos parfums sont inspirés de senteurs connues, ce ne sont pas les originaux. VERA n\'est pas affiliée à ces marques.' },
     },
   ],
 };

@@ -1,3 +1,4 @@
+import { DISCLAIMER } from '@/lib/disclaimer';
 import { Sparkles, Droplets, HandHeart, MessageCircle } from 'lucide-react';
 import { useLang } from '@/lib/useLang';
 
@@ -7,7 +8,7 @@ const dict = {
   steps: [
     {
       t: { ar: 'اختر عطرك', en: 'Choose Your Fragrance', fr: 'Choisissez Votre Parfum' },
-      d: { ar: 'تصفح تشكيلتنا من أشهر العطور العالمية واختر ما يشبهك.', en: 'Browse our collection of iconic international fragrances and choose the one that is uniquely you.', fr: 'Parcourez notre collection de parfums internationaux iconiques et choisissez celle qui vous ressemble.' },
+      d: { ar: 'تصفح عطورنا المستوحاة من روائح عالمية واختر ما يشبهك.', en: 'Browse our fragrances inspired by well-known scents and choose the one that is uniquely you.', fr: 'Parcourez nos parfums inspirés de senteurs connues et choisissez celle qui vous ressemble.' },
     },
     {
       t: { ar: 'اختر حجمك', en: 'Select Your Size', fr: 'Choisissez Votre Taille' },
@@ -15,7 +16,7 @@ const dict = {
     },
     {
       t: { ar: 'نملأ قنينتك', en: 'We Fill Your Bottle', fr: 'Nous Remplissons Votre Flacon' },
-      d: { ar: 'نملأ قنينة فيرا الفاخرة بالعطر الذي اخترته بعناية فائقة.', en: 'We carefully fill your luxury VERA bottle with your chosen fragrance.', fr: 'Nous remplissons soigneusement votre flacon de luxe VERA avec le parfum choisi.' },
+      d: { ar: 'نملأ قنينة فيرا الفاخرة بعطرنا المستوحى من اختيارك بعناية فائقة.', en: 'We carefully fill your luxury VERA bottle with our fragrance inspired by your choice.', fr: 'Nous remplissons soigneusement votre flacon de luxe VERA avec notre parfum inspiré de votre choix.' },
     },
     {
       t: { ar: 'اطلب عبر واتساب', en: 'Order via WhatsApp', fr: 'Commandez via WhatsApp' },
@@ -52,6 +53,7 @@ export default function How() {
             );
           })}
         </div>
+        <p className="mx-auto mt-12 max-w-3xl border border-burgundy/20 p-5 text-center text-[13px] leading-relaxed text-wine/80">{tr(DISCLAIMER, lang)}</p>
       </div>
     </div>
   );

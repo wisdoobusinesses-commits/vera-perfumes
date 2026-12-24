@@ -10,7 +10,7 @@ const dict = {
   title: { ar: 'تشكيلة فيرا', en: 'The VERA Collection', fr: 'La Collection VERA' },
   sub: {
     ar: 'كل عطر عالمي شهير، في قنينة فيرا المميزة.',
-    en: 'Every iconic fragrance, in the signature VERA bottle.',
+    en: 'Fragrances inspired by iconic scents, in the signature VERA bottle.',
     fr: 'Chaque parfum iconique, dans le flacon signature VERA.',
   },
   select: { ar: 'اختر العطر', en: 'Select', fr: 'Choisir' },

@@ -9,7 +9,7 @@ import type { Fragrance } from '@/lib/types';
 
 const dict = {
   title: { ar: 'ابحث عن عطرك المميز', en: 'Find Your Signature Scent', fr: 'Trouvez Votre Parfum Signature' },
-  sub: { ar: 'من بين أشهر العطور العالمية، اختر ما يشبهك.', en: "Among the world's most iconic fragrances, choose the one that is you.", fr: 'Parmi les parfums les plus iconiques au monde, choisissez celui qui vous ressemble.' },
+  sub: { ar: 'من بين عطور مستوحاة من أشهر الروائح العالمية، اختر ما يشبهك.', en: "Among the fragrances inspired by iconic scents, choose the one that is you.", fr: 'Parmi les parfums les plus iconiques au monde, choisissez celui qui vous ressemble.' },
   search: { ar: 'ابحث باسم العطر أو العلامة...', en: 'Search by fragrance or brand...', fr: 'Rechercher par parfum ou marque...' },
   all: { ar: 'كل العائلات', en: 'All Families', fr: 'Toutes les Familles' },
   noResults: { ar: 'لا توجد عطور مطابقة لبحثك.', en: 'No fragrances match your search.', fr: 'Aucun parfum ne correspond à votre recherche.' },

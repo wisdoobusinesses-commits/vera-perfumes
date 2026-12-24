@@ -16,7 +16,7 @@ const dict = {
     fr: "Notre flacon signature — verre givré ivoire chaleureux couronné d'une sphère de bois naturel — est une toile pour le parfum que vous choisissez. Vous choisissez l'histoire ; nous lui donnons une forme digne d'elle.",
   },
   values: [
-    { t: { ar: 'الأصالة', en: 'Authenticity', fr: 'Authenticité' }, d: { ar: 'عطور أصلية من مصادر موثوقة.', en: 'Genuine fragrances, sourced with integrity.', fr: 'Des parfums authentiques, sourcés avec intégrité.' } },
+    { t: { ar: 'الأصالة', en: 'Authenticity', fr: 'Authenticité' }, d: { ar: 'نوضح لك أن عطورنا مستوحاة وليست أصلية.', en: 'We state clearly that our scents are inspired, not originals.', fr: 'Nos parfums sont inspirés, pas originaux.' } },
     { t: { ar: 'الجمال', en: 'Beauty', fr: 'Beauté' }, d: { ar: 'تصميم يليق بمكانتك وعطرك.', en: 'A design worthy of you and your scent.', fr: 'Un design digne de vous et de votre parfum.' } },
     { t: { ar: 'البساطة', en: 'Simplicity', fr: 'Simplicité' }, d: { ar: 'تجربة شراء سلسة من الاختيار إلى الطلب.', en: 'A seamless journey from selection to order.', fr: 'Un parcours fluide, de la sélection à la commande.' } },
   ],

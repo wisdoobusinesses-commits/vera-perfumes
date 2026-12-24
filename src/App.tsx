@@ -33,8 +33,8 @@ const dict = {
     eyebrow: { ar: 'دار عطور فاخرة', en: 'Luxury Fragrance House', fr: 'Maison de Parfum de Luxe' },
     title: { ar: 'عطرك، هويتك', en: 'Your Fragrance. Your Identity.', fr: 'Votre Parfum. Votre Identité.' },
     subtitle: {
-      ar: 'اكتشف العطر الذي يروي حكايتك — أشهر العطور العالمية في قنينة فيرا المميزة.',
-      en: 'Discover the scent that tells your story — iconic international fragrances in the signature VERA bottle.',
+      ar: 'اكتشف العطر الذي يروي حكايتك — عطور مستوحاة من أشهر الروائح العالمية في قنينة فيرا المميزة.',
+      en: 'Discover the scent that tells your story — fragrances inspired by iconic scents in the signature VERA bottle.',
       fr: 'Découvrez le parfum qui raconte votre histoire — des fragrances iconiques dans le flacon signature VERA.',
     },
     cta1: { ar: 'اكتشف عطرك', en: 'Discover Your Scent', fr: 'Découvrez Votre Parfum' },
@@ -45,7 +45,7 @@ const dict = {
     title: { ar: 'قنينة واحدة. حكايتك الخاصة.', en: 'One Bottle. Your Own Story.', fr: 'Un Flacon. Votre Propre Histoire.' },
     text: {
       ar: 'صممنا قنينة واحدة استثنائية من الزجاج المصنفر العاجي الدافئ بتاج خشبي طبيعي، ونملؤها بالعطر العالمي الذي تختاره أنت. فيرا لا تبيع لك علامة تجارية، بل تمنحك تجربة شخصية بحتة.',
-      en: 'We crafted one exceptional bottle of warm frosted ivory glass crowned with a natural wooden sphere, and fill it with the iconic fragrance you choose. VERA does not sell you a brand — it gives you a purely personal experience.',
+      en: 'We crafted one exceptional bottle of warm frosted ivory glass crowned with a natural wooden sphere, and fill it with the inspired fragrance you choose. VERA does not sell you a brand — it gives you a purely personal experience.',
       fr: "Nous avons créé un flacon exceptionnel en verre givré ivoire chaleureux couronné d'une sphère de bois naturel, et le remplissons du parfum iconique de votre choix. VERA ne vous vend pas une marque — elle vous offre une expérience purement personnelle.",
     },
     cta: { ar: 'اكتشف المزيد', en: 'Discover More', fr: 'En Savoir Plus' },

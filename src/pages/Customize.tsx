@@ -113,28 +113,12 @@ export default function Customize() {
                   </button>
                 </div>
               </div>
-              <div>
-                <p className="label-lux">{tr(dict.unitPrice, lang)}</p>
-                <p className="font-display text-2xl font-semibold text-burgundy">
-                  {unitPrice.toFixed(2)} {tr({ ar: 'د.م.', en: 'MAD', fr: 'MAD' }, lang)}
-                </p>
-              </div>
             </div>
 
-            <div className="mt-6 flex items-center justify-between border-t border-burgundy/15 pt-5">
-              <span className="text-[12px] uppercase tracking-luxe text-wine/60">{tr(dict.subtotal, lang)}</span>
-              <span className="font-display text-3xl font-semibold text-burgundy-dark">
-                {subtotal.toFixed(2)} {tr({ ar: 'د.م.', en: 'MAD', fr: 'MAD' }, lang)}
-              </span>
-            </div>
-
-            <button onClick={handleAdd} disabled={unitPrice <= 0 || !f.available} className="btn-primary mt-7 w-full sm:w-auto">
+            <button onClick={handleAdd} disabled={!f.available} className="btn-primary mt-7 w-full sm:w-auto">
               {added ? <Check size={17} /> : <ShoppingBag size={17} />}
               {added ? tr(dict.added, lang) : tr(dict.add, lang)}
             </button>
-            {unitPrice <= 0 && (
-              <p className="mt-3 text-[12px] text-burgundy/50">{tr(dict.samplePrices, lang)}</p>
-            )}
           </div>
         </div>
       </div>

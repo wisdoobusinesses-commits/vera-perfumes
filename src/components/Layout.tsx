@@ -1,3 +1,4 @@
+import { DISCLAIMER } from '@/lib/disclaimer';
 import { Link, NavLink } from 'react-router-dom';
 import { ShoppingBag, Menu, X, Instagram, Facebook, Mail, ShieldCheck, MessageCircle } from 'lucide-react';
 import { useState } from 'react';
@@ -101,6 +102,7 @@ export function Footer() {
         <div className="flex flex-col items-center gap-8 text-center">
           <Link to="/" className="bg-beige px-6 py-3"><img src="/logo.png" alt="VERA PARFUMS" className="h-14 w-auto" /></Link>
           <div className="gold-line" />
+          <p className="max-w-2xl text-[11px] leading-relaxed text-ivory/60">{DISCLAIMER[lang]}</p>
           <p className="max-w-md text-[13px] leading-relaxed text-ivory/60">
             © {year} VERA PARFUMS — {tr({ ar: 'عطرك، هويتك', en: 'Your Fragrance. Your Identity.', fr: 'Votre Parfum. Votre Identité.' }, lang)}
           </p>
