@@ -55,7 +55,7 @@ export default function Customize() {
   const subtotal = unitPrice * qty;
 
   const handleAdd = () => {
-    addItem({ fragranceId: f.id, name: fname, brand: fbrand, size, quantity: qty, unitPrice });
+    addItem({ fragranceId: f.id, name: `${(f as any).vera} · ${fname}`, brand: fbrand, size, quantity: qty, unitPrice });
     setAdded(true);
     setTimeout(() => setAdded(false), 2500);
   };

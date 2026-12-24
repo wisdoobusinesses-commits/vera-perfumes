@@ -46,13 +46,23 @@ Gypsy Water|Byredo|u|woody
 Wood Sage & Sea Salt|Jo Malone|u|fresh`.split('\n').map((r) => r.split('|'));
 export const genderOf = (name: string): Gender => (rows.find((r) => r[0] === name)?.[2] as Gender) ?? (['Miss Dior', 'Black Opium', 'Si', 'Angel', 'Delina'].includes(name) ? 'w' : ["L'Homme", 'Acqua di Giò', "Terre d'Hermès", 'Gentleman', 'Y'].includes(name) ? 'm' : 'u');
 export const POPULAR = ['Coco Mademoiselle', 'Good Girl', 'La Vie Est Belle', 'Sauvage', 'Bleu de Chanel', 'Baccarat Rouge 540'];
+const UNITS = ['', 'Un', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sept', 'Huit', 'Neuf', 'Dix', 'Onze', 'Douze', 'Treize', 'Quatorze', 'Quinze', 'Seize', 'Dix-sept', 'Dix-huit', 'Dix-neuf'];
+function french(n: number): string {
+  if (n < 20) return UNITS[n];
+  if (n >= 70) return `N° ${n}`;
+  const tens = ['', '', 'Vingt', 'Trente', 'Quarante', 'Cinquante', 'Soixante'][Math.floor(n / 10)];
+  const u = n % 10;
+  return u === 0 ? tens : u === 1 ? `${tens} et un` : `${tens}-${UNITS[u].toLowerCase()}`;
+}
 export function withCatalog(db: Fragrance[]): Fragrance[] {
   const extra = rows.filter((r) => !db.some((f) => f.name === r[0])).map(([name, brand, , family], i) => ({
     id: 'c-' + name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), name, brand, name_ar: name, brand_ar: brand, name_fr: name, family,
     top_notes: '', heart_notes: '', base_notes: '', image_source: null, image_license: null, available: true, sort_order: 100 + i,
   } as unknown as Fragrance));
-  return [...db, ...extra].map((f) => ({
+  return [...db, ...extra].map((f, n) => ({
     ...f,
+    orig: f.name,
+    vera: french(n + 1),
     image_url: bottle,
     description_ar: `عطر من تركيبتنا مستوحى من رائحة ${f.name}. ليس المنتج الأصلي.`,
     description_en: `Our own fragrance inspired by the scent of ${f.name}. Not the original product.`,
