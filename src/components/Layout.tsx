@@ -26,7 +26,7 @@ export function Header() {
     <header className="fixed inset-x-0 top-0 z-50">
       <div className="bg-beige/95 text-burgundy-dark backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-10">
-          <Link to="/" className="shrink-0" onClick={() =><img src="/logo.png" alt="VERA PARFUMS" className="h-11 w-auto" /></Link>
+          <Link to="/" className="shrink-0" onClick={() => setOpen(false)}><img src="/logo.png" alt="VERA PARFUMS" className="h-11 w-auto" /></Link>
           <nav className="hidden items-center gap-7 xl:flex">
             {navItems.map((n) => (
               <NavLink
